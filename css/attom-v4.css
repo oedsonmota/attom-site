@@ -1211,3 +1211,5 @@ body{font-feature-settings:normal}
 @media (max-width:900px){.capas{grid-template-columns:1fr!important}}
 .capas{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 @media (max-width:760px){.capas{grid-template-columns:1fr!important}}
+.case-galeria{grid-template-columns:1fr!important}
+.case-galeria>*{grid-column:auto!important}
