@@ -1263,3 +1263,17 @@ body{font-feature-settings:normal}
 .cta-ig:hover{opacity:1}
 @media (max-width:520px){.cta-ig{display:flex;margin:16px 0 0}}
 .cta-ig{display:flex!important;width:max-content;margin:22px 0 0!important}
+/* v65: origem do estúdio */
+.og{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,96px);align-items:start}
+.og-selo{background:var(--gelo);color:var(--azul);margin-bottom:22px}
+.og-txt .h2{margin:0 0 18px}
+.og-txt .lead{margin:0 0 26px;max-width:34ch}
+.og-corpo{display:grid;gap:14px}
+.og-corpo p{margin:0;font-size:17px;line-height:1.6;color:var(--cinza-5);max-width:58ch}
+.og-fatos{list-style:none;margin:0;padding:clamp(24px,3vw,36px);border-radius:var(--r);background:var(--azul);color:#fff;display:grid;gap:0;position:sticky;top:110px}
+.og-fatos li{display:grid;gap:4px;padding:20px 0;border-top:1px solid rgba(255,255,255,.22)}
+.og-fatos li:first-child{border-top:0;padding-top:0}.og-fatos li:last-child{padding-bottom:0}
+.og-fatos b{font-weight:600;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.035em;line-height:1.05}
+.og-fatos span{font-size:15px;line-height:1.45;color:rgba(255,255,255,.82)}
+@media (max-width:900px){.og{grid-template-columns:1fr}.og-fatos{position:relative;top:auto}}
+.og-selo i{background:var(--azul)!important;box-shadow:none!important}
