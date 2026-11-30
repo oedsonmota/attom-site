@@ -1204,3 +1204,6 @@ body{font-feature-settings:normal}
 .vr-tela video{top:0!important;bottom:0!important;height:100%!important;aspect-ratio:auto!important;transform:none!important;object-fit:cover!important}
 .vr-tela::after{display:block!important;content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 78%,rgba(0,0,0,.35))}
 .btn,.btn:hover,.btn:focus-visible,.nav-cta,.nav-cta:hover,.vr-bt,.vr-bt:hover,.apl .btn,.menu-movel a.btn,.alterna button{box-shadow:none!important}
+
+.ra-leit b{display:block;margin-bottom:6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--azul-claro)}
+.ra-leit{font-weight:500;color:#fff!important}
