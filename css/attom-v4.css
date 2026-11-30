@@ -1282,14 +1282,15 @@ body{font-feature-settings:normal}
    O estado final é o estado normal; a entrada é uma animação que só preenche o início (backwards),
    assim o hover volta a responder na hora e nada pisca. Tudo na mesma curva e no atraso do card. */
 .pils{--e:cubic-bezier(.22,1,.36,1);--mola:cubic-bezier(.34,1.56,.64,1)}
-.pils .pil{transition:transform .6s var(--e)}
+.pils .pil{transition:background-color .5s var(--e)}
+.pils .pil:hover{transform:none}
 .pils .pil.visivel{animation:pilIn .9s var(--e) var(--d,0ms) backwards}
 .pg *{transform-box:fill-box;transform-origin:center}
 /* estado final como base (anula as transições antigas) */
-.pils .pg .pm-p,.pils .pg .pm-voce,.pils .pg .pg-q,.pils .pg .pg-tela,.pils .pg .pg-l,.pils .pg .pg-bt,.pils .pg .pg-sw,.pils .pg .pg-aa{opacity:1;transform:none;transition:none}
-.pils .pg .pm-traco{opacity:.7;transition:none}
-.pils .pg .pm-halo{opacity:.15;transition:none}
-.pils .pil--preto .pg-tela.t2{opacity:1;transform:none;transition:none}
+.pils .pg .pm-p,.pils .pg .pm-voce,.pils .pg .pg-q,.pils .pg .pg-tela,.pils .pg .pg-l,.pils .pg .pg-bt,.pils .pg .pg-sw,.pils .pg .pg-aa{opacity:1;transform:none}
+.pils .pg .pm-traco{opacity:.7}
+.pils .pg .pm-halo{opacity:.15}
+.pils .pil--preto .pg-tela.t2{opacity:1;transform:none}
 .pils .pg .pg-l,.pils .pg .pg-bt{transform-origin:left center}
 /* 01 Estratégia: eixos, pontos em sequência, caminho que flui até o alvo */
 .pils .pil.visivel .pm-eixo{animation:aCresce .9s var(--e) calc(var(--d,0ms) + 150ms) backwards}
@@ -1305,8 +1306,6 @@ body{font-feature-settings:normal}
 .pils .pil.visivel .s1{animation:aPop .7s var(--e) calc(var(--d,0ms) + 600ms) backwards}
 .pils .pil.visivel .s2{animation:aPop .7s var(--e) calc(var(--d,0ms) + 680ms) backwards}
 .pils .pil.visivel .s3{animation:aPop .7s var(--e) calc(var(--d,0ms) + 760ms) backwards}
-.pils .pg .q1{transition:transform .6s var(--e)}
-.pils .pil:hover .pg .q1{transform:rotate(-8deg);transform-origin:center}
 /* 03 Aplicação: telas entram e o conteúdo carrega linha a linha */
 .pils .pil.visivel .pg-tela.t1{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 200ms) backwards}
 .pils .pil.visivel .pg-tela.t2{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 420ms) backwards}
@@ -1318,6 +1317,29 @@ body{font-feature-settings:normal}
 .pils .pil--preto.visivel .pg > :nth-child(7){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 730ms) backwards}
 .pils .pil--preto.visivel .pg > :nth-child(9){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 640ms) backwards}
 .pils .pil--preto.visivel .pg > :nth-child(10){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 760ms) backwards}
+/* hover: a cada bloco a ilustração reage; o card não se mexe (era o card subindo que tirava o cursor e fazia tremer).
+   Mesma transição na ida e na volta, sem atraso. */
+.pils .pil .pg *{transition:transform .7s var(--e),opacity .5s var(--e),fill .5s var(--e)}
+/* 01 Estratégia: os pontos se aproximam, o caminho acelera e o alvo cresce */
+.pils .pil--cinza:hover .pm-p{transform:translate(6px,-4px)}
+.pils .pil--cinza:hover .pm-voce{transform:scale(1.25)}
+.pils .pil--cinza:hover .pm-halo{opacity:.22}
+.pils .pil--cinza:hover .pm-traco{opacity:1}
+/* 02 Identidade: as formas ganham vida juntas */
+.pils .pil .pg .q1{transform-origin:center}
+.pils .pil--azul:hover .q1{transform:rotate(-12deg)}
+.pils .pil--azul:hover .q2{transform:scale(1.1)}
+.pils .pil--azul:hover .q3{transform:translateY(-6px)}
+.pils .pil--azul:hover .pg-aa{transform:translateX(4px)}
+.pils .pil--azul:hover .s1{transform:translateX(-6px)}
+.pils .pil--azul:hover .s3{transform:translateX(6px)}
+.pils .pil--azul:hover .s2{transform:scale(1.12)}
+/* 03 Aplicação: o celular sobe, a tela abre e os botões acendem */
+.pils .pil--preto:hover .pg-tela.t1{transform:translateX(-4px)}
+.pils .pil--preto:hover .pg > :nth-child(n+2):nth-child(-n+7){transform:translateX(-4px)}
+.pils .pil--preto:hover .pg-tela.t2,.pils .pil--preto:hover .pg > :nth-child(9),.pils .pil--preto:hover .pg > :nth-child(10){transform:translateY(-8px)}
+.pils .pil--preto:hover .pg-bt{fill:var(--azul-claro)}
+.pils .pil--preto:hover .pg > :nth-child(10){transform:translateY(-8px) scaleX(1.06)}
 @keyframes pilIn{from{opacity:0;transform:translateY(26px)}}
 @keyframes aCresce{from{opacity:0;transform:scale(0)}}
 @keyframes aPop{from{opacity:0;transform:scale(.4)}}
