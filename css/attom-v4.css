@@ -1277,3 +1277,54 @@ body{font-feature-settings:normal}
 .og-fatos span{font-size:15px;line-height:1.45;color:rgba(255,255,255,.82)}
 @media (max-width:900px){.og{grid-template-columns:1fr}.og-fatos{position:relative;top:auto}}
 .og-selo i{background:var(--azul)!important;box-shadow:none!important}
+
+/* v66: ilustrações dos pilares, entrada contínua e sem salto.
+   O estado final é o estado normal; a entrada é uma animação que só preenche o início (backwards),
+   assim o hover volta a responder na hora e nada pisca. Tudo na mesma curva e no atraso do card. */
+.pils{--e:cubic-bezier(.22,1,.36,1);--mola:cubic-bezier(.34,1.56,.64,1)}
+.pils .pil{transition:transform .6s var(--e)}
+.pils .pil.visivel{animation:pilIn .9s var(--e) var(--d,0ms) backwards}
+.pg *{transform-box:fill-box;transform-origin:center}
+/* estado final como base (anula as transições antigas) */
+.pils .pg .pm-p,.pils .pg .pm-voce,.pils .pg .pg-q,.pils .pg .pg-tela,.pils .pg .pg-l,.pils .pg .pg-bt,.pils .pg .pg-sw,.pils .pg .pg-aa{opacity:1;transform:none;transition:none}
+.pils .pg .pm-traco{opacity:.7;transition:none}
+.pils .pg .pm-halo{opacity:.15;transition:none}
+.pils .pil--preto .pg-tela.t2{opacity:1;transform:none;transition:none}
+.pils .pg .pg-l,.pils .pg .pg-bt{transform-origin:left center}
+/* 01 Estratégia: eixos, pontos em sequência, caminho que flui até o alvo */
+.pils .pil.visivel .pm-eixo{animation:aCresce .9s var(--e) calc(var(--d,0ms) + 150ms) backwards}
+.pils .pil.visivel .pm-p{animation:aPop .7s var(--e) calc(var(--d,0ms) + 300ms + var(--i)*70ms) backwards}
+.pils .pil.visivel .pm-traco{animation:aSurge .8s var(--e) calc(var(--d,0ms) + 750ms) backwards,aFlui 1.4s linear infinite}
+.pils .pil.visivel .pm-halo{animation:aSurge .6s var(--e) calc(var(--d,0ms) + 1000ms) backwards,aPulsa 3s ease-in-out calc(var(--d,0ms) + 1600ms) infinite}
+.pils .pil.visivel .pm-voce{animation:aNasce .8s var(--mola) calc(var(--d,0ms) + 950ms) backwards}
+/* 02 Identidade: formas sobem em cascata, depois o Aa e as cores */
+.pils .pil.visivel .q1{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 200ms) backwards}
+.pils .pil.visivel .q2{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 300ms) backwards}
+.pils .pil.visivel .q3{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 400ms) backwards}
+.pils .pil.visivel .pg-aa{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 500ms) backwards}
+.pils .pil.visivel .s1{animation:aPop .7s var(--e) calc(var(--d,0ms) + 600ms) backwards}
+.pils .pil.visivel .s2{animation:aPop .7s var(--e) calc(var(--d,0ms) + 680ms) backwards}
+.pils .pil.visivel .s3{animation:aPop .7s var(--e) calc(var(--d,0ms) + 760ms) backwards}
+.pils .pg .q1{transition:transform .6s var(--e)}
+.pils .pil:hover .pg .q1{transform:rotate(-8deg);transform-origin:center}
+/* 03 Aplicação: telas entram e o conteúdo carrega linha a linha */
+.pils .pil.visivel .pg-tela.t1{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 200ms) backwards}
+.pils .pil.visivel .pg-tela.t2{animation:aSobe .8s var(--e) calc(var(--d,0ms) + 420ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(2){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 380ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(3){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 450ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(4){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 520ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(5){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 590ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(6){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 660ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(7){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 730ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(9){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 640ms) backwards}
+.pils .pil--preto.visivel .pg > :nth-child(10){animation:aPreenche .7s var(--e) calc(var(--d,0ms) + 760ms) backwards}
+@keyframes pilIn{from{opacity:0;transform:translateY(26px)}}
+@keyframes aCresce{from{opacity:0;transform:scale(0)}}
+@keyframes aPop{from{opacity:0;transform:scale(.4)}}
+@keyframes aNasce{from{transform:scale(0)}}
+@keyframes aSurge{from{opacity:0}}
+@keyframes aSobe{from{opacity:0;transform:translateY(14px)}}
+@keyframes aPreenche{from{opacity:0;transform:scaleX(.15)}}
+@keyframes aFlui{to{stroke-dashoffset:-20}}
+@keyframes aPulsa{50%{transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){.pils .pil,.pils .pil *{animation:none!important;transition:none!important}}
