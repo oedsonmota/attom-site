@@ -1226,3 +1226,35 @@ body{font-feature-settings:normal}
 .case-prox:hover{background:#fff!important;color:var(--tinta)!important}
 .case-prox:hover b{color:var(--azul)}
 .case-prox:hover b::after{transform:translateX(6px)}
+.vr-p{max-width:62ch!important}
+/* v62: demo da Vitrine Real: loja → toque na bolinha → story abre */
+.vr-tela{background:#fff!important}
+.vr-loja{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;padding:50px 14px 14px;background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+.vl-topo{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:-.01em}
+.vl-menu{display:grid;gap:4px;width:16px}.vl-menu i{height:2px;background:#111;border-radius:2px}
+.vl-sacola{width:16px;height:16px;border:2px solid #111;border-radius:3px 3px 5px 5px}
+.vl-foto{flex:1;min-height:0;border-radius:14px;background:linear-gradient(160deg,#F4EFE9,#E9E1D7);display:grid;place-items:center}
+.vl-frasco{width:34%;aspect-ratio:1/2.1;border-radius:10px 10px 14px 14px;background:linear-gradient(90deg,#B4631E,#E39A49 55%,#B4631E);position:relative;box-shadow:0 18px 30px -16px rgba(80,40,0,.5)}
+.vl-frasco::before{content:"";position:absolute;left:28%;right:28%;top:-22%;height:24%;border-radius:6px 6px 2px 2px;background:#1C1C1E}
+.vl-frasco::after{content:"";position:absolute;left:14%;right:14%;top:38%;height:26%;border-radius:4px;background:#FFF6EC}
+.vl-info{display:grid;gap:3px}
+.vl-cat{font-size:11px;color:#8E8E93}
+.vl-nome{font-size:16px;letter-spacing:-.02em}
+.vl-estrelas{font-size:11px;color:#F5A623}.vl-estrelas em{font-style:normal;color:#8E8E93}
+.vl-stories{display:grid;gap:8px}
+.vl-tit{font-size:11px;font-weight:600;color:#111}
+.vl-bolas{display:flex;gap:10px}
+.vl-b{position:relative;width:52px;height:52px;border-radius:50%;padding:2px;background:conic-gradient(#F43217,#FF8A3D,#F43217)}
+.vl-b img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #fff;display:block}
+.vl-bt{display:block;text-align:center;padding:12px;border-radius:12px;background:#111;color:#fff;font-size:13px;font-weight:600}
+.vl-dedo{position:absolute;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.55);border:2px solid rgba(17,17,17,.35);box-shadow:0 6px 18px rgba(0,0,0,.25);left:var(--dx,50%);top:var(--dy,80%);transform:translate(-50%,-50%) scale(1.6);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
+.vr-tela.toque .vl-dedo{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.vr-tela.toque .vl-b1{transform:scale(.92);transition:transform .2s .2s}
+.vr-story{position:absolute;inset:0;z-index:3;background:#1C1C1E;clip-path:circle(0px at var(--cx,20%) var(--cy,75%));transition:clip-path .7s cubic-bezier(.6,0,.2,1)}
+.vr-tela.aberto .vr-story{clip-path:circle(160% at var(--cx,20%) var(--cy,75%))}
+.vr-tela .vr-story video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vr-tela:not(.aberto) .vr-barras i.on i{animation:none;transform:scaleX(0)}
+@media (prefers-reduced-motion:reduce){.vr-story{transition:none}}
+.vr-tela::after{display:none!important}
+.vr-story::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 78%,rgba(0,0,0,.35))}
+.vr-story .vr-story-topo,.vr-story .vr-prod{z-index:2}

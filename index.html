@@ -153,7 +153,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;display=swap">
-<link rel="stylesheet" href="css/attom-v4.css?v=61">
+<link rel="stylesheet" href="css/attom-v4.css?v=62">
 <link rel="stylesheet" href="css/aplicar.css?v=5">
 <script>window.emEvento=function(){(window.__emq=window.__emq||[]).push([].slice.call(arguments))};window.emPessoa=function(){};</script>
 </head>
@@ -282,10 +282,20 @@
       <div class="vr-caixa">
         <div class="vr-fone-col">
           <div class="vr-fone">
-            <div class="vr-tela">
-              <video src="media/vr-demo.mp4" poster="media/vr-demo.jpg" autoplay muted loop playsinline preload="auto"></video>
+            <div class="vr-tela" data-vr-demo>
+              <div class="vr-loja" aria-hidden="true">
+                <div class="vl-topo"><span class="vl-menu"><i></i><i></i></span><b>sua loja</b><span class="vl-sacola"></span></div>
+                <div class="vl-foto"><span class="vl-frasco"></span></div>
+                <div class="vl-info"><span class="vl-cat">Skincare</span><b class="vl-nome">Sérum Vitamina C</b><span class="vl-estrelas">★★★★★ <em>312 avaliações</em></span></div>
+                <div class="vl-stories"><span class="vl-tit">Veja quem já usa</span><div class="vl-bolas"><span class="vl-b vl-b1"><img src="media/vr-c1.jpg" alt=""></span><span class="vl-b"><img src="media/vr-c2.jpg" alt=""></span><span class="vl-b"><img src="media/vr-c3.jpg" alt=""></span><span class="vl-b"><img src="media/vr-c4.jpg" alt=""></span></div></div>
+                <span class="vl-bt">Adicionar à sacola</span>
+                <span class="vl-dedo"></span>
+              </div>
+              <div class="vr-story">
+              <video src="media/vr-demo.mp4" poster="media/vr-demo.jpg" muted playsinline preload="auto"></video>
               <div class="vr-story-topo"><span class="vr-barras"><i class="on"><i></i></i><i></i><i></i><i></i></span><span class="vr-user"><b></b>@carol.reis</span></div>
               <div class="vr-prod"><span class="vr-prod-img"></span><span class="vr-prod-nome">Sérum Vitamina C</span><span class="vr-comprar">Comprar</span></div>
+              </div>
             </div>
           </div>
           <span class="vr-nota">Demonstração com vídeos de banco de imagens</span>
@@ -384,7 +394,7 @@
 <script src="js/casos-dados.js?v=8"></script>
 <script>window.ATTOM_P=window.ATTOM_P.filter(function(p){return p.slug==="ancoragem"||p.slug==="anne-amazing-waist"||p.slug==="recanto-raiz"||p.slug==="psicotelier"});</script>
 <script src="js/attom.js?v=4"></script>
-<script src="js/attom-v4.js?v=10"></script>
+<script src="js/attom-v4.js?v=11"></script>
 <script src="js/aplicar.js?v=6" defer></script>
 </body>
 </html>

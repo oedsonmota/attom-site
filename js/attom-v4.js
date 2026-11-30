@@ -199,3 +199,21 @@
     while (n && n !== fim) { var prox = n.nextSibling; j.appendChild(n); n = prox; }
   });
 })();
+
+/* Vitrine Real: loja → toque na bolinha → story abre e toca → volta */
+(function(){
+  var t=document.querySelector('[data-vr-demo]'); if(!t) return;
+  var v=t.querySelector('.vr-story video'), b=t.querySelector('.vl-b1'), timers=[], rodando=false;
+  function pos(){var r=t.getBoundingClientRect(), q=b.getBoundingClientRect();var x=q.left+q.width/2-r.left, y=q.top+q.height/2-r.top;t.style.setProperty('--cx',x+'px');t.style.setProperty('--cy',y+'px');t.style.setProperty('--dx',x+'px');t.style.setProperty('--dy',y+'px');}
+  function ciclo(){
+    t.classList.remove('aberto','toque'); pos();
+    timers.push(setTimeout(function(){t.classList.add('toque');},1600));
+    timers.push(setTimeout(function(){t.classList.add('aberto');t.classList.remove('toque');try{v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}},2400));
+  }
+  v.addEventListener('ended',function(){t.classList.remove('aberto');timers.push(setTimeout(ciclo,900));});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting&&!rodando){rodando=true;ciclo();}
+    else if(!e.isIntersecting&&rodando){rodando=false;timers.forEach(clearTimeout);timers=[];v.pause();t.classList.remove('aberto','toque');}
+  });},{threshold:.4});
+  io.observe(t); window.addEventListener('resize',pos);
+})();
