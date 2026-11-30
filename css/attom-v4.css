@@ -1258,3 +1258,4 @@ body{font-feature-settings:normal}
 .vr-tela::after{display:none!important}
 .vr-story::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 78%,rgba(0,0,0,.35))}
 .vr-story .vr-story-topo,.vr-story .vr-prod{z-index:2}
+.radar .rd-nota{max-width:none!important}
