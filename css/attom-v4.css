@@ -1213,3 +1213,16 @@ body{font-feature-settings:normal}
 @media (max-width:760px){.capas{grid-template-columns:1fr!important}}
 .case-galeria{grid-template-columns:1fr!important}
 .case-galeria>*{grid-column:auto!important}
+/* v61: topo e rodapé dos cases discretos, o projeto é o destaque */
+.case-capa{background:#fff!important;color:var(--tinta)!important;padding:clamp(40px,5vw,64px) 0 clamp(20px,2.4vw,28px)!important}
+.case-capa .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.case-capa h2{order:1;font-size:clamp(28px,3.2vw,44px)!important;letter-spacing:-.04em!important;line-height:1!important;margin:0!important}
+.case-capa .seg{order:2;opacity:1!important;color:var(--cinza-4);font-size:13px}
+.case-hero-img img,.case-hero-img video{border-radius:var(--r)!important}
+.case-prox{flex-direction:row!important;justify-content:space-between;align-items:center;gap:16px;padding:28px max(var(--pad),calc((100vw - var(--larg))/2 + var(--pad)))!important;background:#fff!important;color:var(--tinta)!important;margin-top:clamp(48px,6vw,80px)}
+.case-prox span{font-size:13px}
+.case-prox b{font-size:clamp(22px,2.2vw,30px)!important;letter-spacing:-.03em!important;line-height:1!important;display:inline-flex;align-items:center;gap:12px}
+.case-prox b::after{content:"→";font-weight:400;color:var(--azul);transition:transform .3s}
+.case-prox:hover{background:#fff!important;color:var(--tinta)!important}
+.case-prox:hover b{color:var(--azul)}
+.case-prox:hover b::after{transform:translateX(6px)}
