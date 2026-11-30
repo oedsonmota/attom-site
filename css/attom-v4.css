@@ -1259,3 +1259,7 @@ body{font-feature-settings:normal}
 .vr-story::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 78%,rgba(0,0,0,.35))}
 .vr-story .vr-story-topo,.vr-story .vr-prod{z-index:2}
 .radar .rd-nota{max-width:none!important}
+.cta-ig{display:inline-flex;align-items:center;gap:8px;margin-left:18px;color:#fff;font-size:15px;font-weight:500;opacity:.85;transition:opacity .2s;vertical-align:middle}
+.cta-ig:hover{opacity:1}
+@media (max-width:520px){.cta-ig{display:flex;margin:16px 0 0}}
+.cta-ig{display:flex!important;width:max-content;margin:22px 0 0!important}
