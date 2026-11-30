@@ -1209,3 +1209,5 @@ body{font-feature-settings:normal}
 .ra-leit{font-weight:500;color:#fff!important}
 .capas{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 @media (max-width:900px){.capas{grid-template-columns:1fr!important}}
+.capas{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media (max-width:760px){.capas{grid-template-columns:1fr!important}}
