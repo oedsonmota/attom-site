@@ -1185,3 +1185,22 @@ body{font-feature-settings:normal}
 .pil.visivel .pg-flecha{transform:none;opacity:1}
 .pg-c{stroke-width:2}
 .pg-c.c1{stroke:var(--cinza-4)}
+
+/* v56: mapa de posicionamento, toggle com contraste, celular sem faixa preta */
+.pm-eixo{stroke:var(--cinza-3);stroke-width:1.5;stroke-dasharray:3 5}
+.pm-p{fill:var(--cinza-3);opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.3);transition:transform .6s var(--ease) calc(var(--i)*60ms),opacity .4s calc(var(--i)*60ms)}
+.pil.visivel .pm-p{opacity:1;transform:none}
+.pm-traco{fill:none;stroke:var(--azul);stroke-width:2;stroke-linecap:round;stroke-dasharray:4 6;opacity:0;transition:opacity .6s .6s}
+.pil.visivel .pm-traco{opacity:.7}
+.pm-halo{fill:var(--azul);opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity .6s .9s}
+.pil.visivel .pm-halo{opacity:.15;animation:pmHalo 2.6s ease-in-out 1.5s infinite}
+.pm-voce{fill:var(--azul);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .7s cubic-bezier(.3,1.5,.5,1) .8s}
+.pil.visivel .pm-voce{transform:none}
+@keyframes pmHalo{50%{transform:scale(1.35);opacity:.06}}
+.alterna{background:rgba(0,0,0,.28)!important}
+.alterna button{color:#fff!important;opacity:.85;font-weight:500}
+.alterna button[aria-pressed=true]{background:#fff!important;color:var(--tinta)!important;opacity:1}
+.vr-tela{background:#1C1C1E!important}
+.vr-tela video{top:0!important;bottom:0!important;height:100%!important;aspect-ratio:auto!important;transform:none!important;object-fit:cover!important}
+.vr-tela::after{display:block!important;content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 18%,transparent 78%,rgba(0,0,0,.35))}
+.btn,.btn:hover,.btn:focus-visible,.nav-cta,.nav-cta:hover,.vr-bt,.vr-bt:hover,.apl .btn,.menu-movel a.btn,.alterna button{box-shadow:none!important}
