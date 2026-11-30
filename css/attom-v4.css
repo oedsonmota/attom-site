@@ -1350,3 +1350,23 @@ body{font-feature-settings:normal}
 @keyframes aFlui{to{stroke-dashoffset:-20}}
 @keyframes aPulsa{50%{transform:scale(1.35)}}
 @media (prefers-reduced-motion:reduce){.pils .pil,.pils .pil *{animation:none!important;transition:none!important}}
+
+/* v68: Vitrine Real no celular: o texto de apresentação vem antes do mockup,
+   depois o celular, e só então os benefícios e os botões */
+@media (max-width:760px){
+  .vr-caixa{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .vr-txt{display:contents}
+  .vr-logo{order:1;align-self:flex-start}
+  .vr-eyebrow{order:2}
+  .vr-h{order:3}
+  .vr-p{order:4}
+  .vr-fone-col{order:5;margin:36px 0 4px}
+  .vr-vs{order:6}
+  .vr-bts{order:7}
+}
+
+/* v68: base do rodapé no celular: uma coluna alinhada, sem quebra solta */
+@media (max-width:760px){
+  .rodape-base{flex-direction:column;align-items:flex-start;gap:12px}
+  .rodape-base a{margin-top:6px;color:rgba(255,255,255,.7)}
+}
