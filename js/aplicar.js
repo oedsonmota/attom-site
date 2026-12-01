@@ -40,6 +40,7 @@
      '<section class="apl-etapa" data-etapa="3">'+
       '<h3>E o momento <span class="dim">de agora.</span></h3>'+
       '<p class="apl-sub">É aqui que a gente entende qual problema a marca precisa resolver.</p>'+
+      '<div class="apl-campo" data-radio="servico"><span class="apl-perg">Qual serviço você procura?</span>'+opcoes('servico',["Diagnóstico de Marca da Loja", "Sistema de Marca para E-commerce", "Direção de Marca Mensal", "Ainda não sei, quero ajuda para escolher"])+'<span class="apl-msg">Escolhe um serviço, ou a última opção se ainda não sabe.</span></div>'+
       '<div class="apl-campo"><label for="apl-trava">O que mais está travando a loja hoje?</label><textarea id="apl-trava" name="desafio" required></textarea><span class="apl-msg">Escreve com as suas palavras, do jeito que vier.</span></div>'+
       '<div class="apl-campo" data-radio="investimento"><span class="apl-perg">O valor do projeto é apresentado na conversa, depois que a gente entender o escopo. A loja tem verba separada para marca neste&nbsp;momento?</span>'+opcoes('investimento',['Tem verba','Quero entender melhor','Ainda não é o momento'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
       '<div class="apl-campo" data-radio="quando"><span class="apl-perg">Quando você quer começar?</span>'+opcoes('quando',['Agora','Nos próximos 3 meses','Ainda estou pesquisando'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
@@ -110,7 +111,7 @@
 
   document.addEventListener('click', function(e){
     var a = e.target.closest('[data-aplicar], a[href="#aplicar"]');
-    if (a) return abre(e);
+    if (a) { var sv = a.getAttribute('data-servico'); if (sv) { var r = box.querySelector('input[name="servico"][value="'+sv+'"]'); if (r) { r.checked = true; var c = r.closest('.apl-campo'); if (c) c.classList.remove('erro'); } } return abre(e); }
     if (e.target.closest('[data-fechar]') && box.contains(e.target)) fecha();
   });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && box.classList.contains('aberto')) fecha(); });
@@ -126,7 +127,8 @@
     if (atual < 3) return mostra(atual + 1);
     if (form.site_hp.value) return mostra(4);
     var dados = new FormData(form); dados.delete('site_hp');
-    dados.append('origem', 'Attom Studio · ' + (location.pathname.indexOf('projetos') > -1 ? 'Página de projetos' : 'Home'));
+    var sv = (form.querySelector('input[name="servico"]:checked') || {}).value || 'Não informado';
+    dados.append('origem', 'Attom Studio · ' + (location.pathname.indexOf('projetos') > -1 ? 'Página de projetos' : 'Home') + ' · ' + sv);
     dados.append('site', 'attomstudio.com');
     seguir.disabled = true; seguir.innerHTML = 'Enviando…';
     fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(dados) })

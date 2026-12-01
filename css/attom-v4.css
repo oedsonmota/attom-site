@@ -1389,3 +1389,21 @@ body{font-feature-settings:normal}
 .cal--8 .cal-sems,.cal--8 .cal-trilho{grid-template-columns:repeat(8,1fr)}
 .cal--8 .cal-trilho{background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/8 - 1px),var(--linha) calc(100%/8 - 1px),var(--linha) calc(100%/8))}
 @media (max-width:760px){.trilha{grid-template-columns:1fr;gap:0}.trilha li:not(:last-child)::after{content:"↓"}}
+
+/* v70: cards de serviço com público, entregáveis e contratação avulsa */
+.pil-para{font-size:15px!important;line-height:1.45}
+.pil-rot{display:block;margin-top:14px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--cinza-4)}
+.pil--azul .pil-rot{color:rgba(255,255,255,.6)}.pil--preto .pil-rot{color:rgba(255,255,255,.45)}
+.pils--escada .pil-rot+ul{margin-top:8px}
+.pils--escada .pil li{font-size:15px;padding:10px 0}
+.pil-pe{margin-top:auto;padding-top:20px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.pil-pe .pil-nota{margin-top:0!important;padding-top:0}
+.pil-avulso{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.04em;padding:7px 12px;border-radius:999px;border:1px solid rgba(11,11,11,.15)}
+.pil-avulso::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--azul)}
+.pil--azul .pil-avulso{border-color:rgba(255,255,255,.35)}.pil--azul .pil-avulso::before{background:#fff}
+.pil--preto .pil-avulso{border-color:rgba(255,255,255,.25)}.pil--preto .pil-avulso::before{background:var(--azul-claro)}
+.pil-btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;padding:12px 18px;border-radius:999px;background:var(--tinta);color:#fff;transition:transform .3s var(--e,ease)}
+.pil-btn:hover{transform:translateX(3px)}
+.pil--azul .pil-btn{background:#fff;color:var(--azul)}
+.pil--preto .pil-btn{background:var(--azul);color:#fff}
+.pil-pe{gap:12px}
