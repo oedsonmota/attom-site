@@ -126,7 +126,8 @@
     if (atual < 3) return mostra(atual + 1);
     if (form.site_hp.value) return mostra(4);
     var dados = new FormData(form); dados.delete('site_hp');
-    dados.append('origem', location.pathname.indexOf('projetos') > -1 ? 'Página de projetos' : 'Home');
+    dados.append('origem', 'Attom Studio · ' + (location.pathname.indexOf('projetos') > -1 ? 'Página de projetos' : 'Home'));
+    dados.append('site', 'attomstudio.com');
     seguir.disabled = true; seguir.innerHTML = 'Enviando…';
     fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(dados) })
       .then(function(){ seguir.disabled = false; mostra(4); if (window.emPessoa) window.emPessoa({nome: form.nome.value, email: form.email.value, whatsapp: form.whatsapp.value}); if (window.emEvento) window.emEvento('Lead', {content_name: 'Aplicação para projeto'}); })
