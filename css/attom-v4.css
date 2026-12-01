@@ -1370,3 +1370,22 @@ body{font-feature-settings:normal}
   .rodape-base{flex-direction:column;align-items:flex-start;gap:12px}
   .rodape-base a{margin-top:6px;color:rgba(255,255,255,.7)}
 }
+
+/* v69: escada de serviços (Diagnóstico → Sistema → Mensal) e método em 8 semanas */
+.pils--escada{align-items:stretch}
+.pil-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pil-tempo{font-size:12px;font-weight:600;letter-spacing:.04em;padding:6px 12px;border-radius:999px;background:#fff;color:var(--tinta);white-space:nowrap}
+.pil--azul .pil-tempo{background:rgba(255,255,255,.16);color:#fff}
+.pil--preto .pil-tempo{background:rgba(255,255,255,.1);color:#fff}
+.pils--escada .pil h3{font-size:clamp(24px,2.1vw,30px);text-wrap:balance}
+.pils--escada .pil li{align-items:flex-start;line-height:1.4}
+.pils--escada .pil li::before{margin-top:.5em}
+.pil-nota{margin-top:auto!important;padding-top:18px;font-size:14px!important;line-height:1.45}
+.pil--destaque{box-shadow:0 24px 60px -24px rgba(17,51,255,.55)}
+.trilha{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:t}
+.trilha li{position:relative;display:flex;align-items:center;gap:10px;padding:14px 0;border-top:1.5px solid var(--tinta);font-weight:500;font-size:16px}
+.trilha li span{font-size:12px;font-weight:600;color:var(--azul)}
+.trilha li:not(:last-child)::after{content:"→";position:absolute;right:0;color:var(--cinza-4)}
+.cal--8 .cal-sems,.cal--8 .cal-trilho{grid-template-columns:repeat(8,1fr)}
+.cal--8 .cal-trilho{background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/8 - 1px),var(--linha) calc(100%/8 - 1px),var(--linha) calc(100%/8))}
+@media (max-width:760px){.trilha{grid-template-columns:1fr;gap:0}.trilha li:not(:last-child)::after{content:"↓"}}
