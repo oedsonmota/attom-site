@@ -401,7 +401,7 @@
       <nav aria-label="Rodapé"><a href="#projetos">Projetos</a><a href="#estudio">Serviços</a><a href="#metodo">Método</a><a href="https://www.instagram.com/attom.studio/" target="_blank" rel="noopener">Instagram ↗</a><a href="#aplicar" data-aplicar>Aplicar</a><a href="privacidade.html">Privacidade</a></nav>
     </div>
     
-    <div class="rodape-base mono"><span>© 2027 Attom® studio</span><span>Rio de Janeiro, BR</span><a href="#topo">Voltar ao topo ↑</a></div>
+    <div class="rodape-base mono"><span>© <span data-ano>2026</span> Attom® studio</span><span>Rio de Janeiro, BR</span><a href="#topo">Voltar ao topo ↑</a></div>
   </div>
 </footer>
 
@@ -430,5 +430,6 @@
 <script src="js/attom.js?v=4"></script>
 <script src="js/attom-v4.js?v=11"></script>
 <script src="js/aplicar.js?v=8" defer></script>
+<script>document.querySelectorAll("[data-ano]").forEach(function(e){e.textContent=new Date().getFullYear()});</script>
 </body>
 </html>
