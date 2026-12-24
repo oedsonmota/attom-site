@@ -28,23 +28,23 @@
      '</section>'+
 
      '<section class="apl-etapa" data-etapa="2">'+
-      '<h3>Agora, <span class="dim">a sua loja.</span></h3>'+
-      '<p class="apl-sub">Assim a gente chega na conversa já sabendo onde a loja está.</p>'+
-      '<div class="apl-campo"><label for="apl-empresa">Nome da loja</label><input id="apl-empresa" name="empresa" required><span class="apl-msg">Qual é o nome da loja?</span></div>'+
-      '<div class="apl-campo"><label for="apl-link">Site da loja ou Instagram</label><input id="apl-link" name="link" placeholder="sualoja.com.br"></div>'+
-      '<div class="apl-campo"><label for="apl-segmento">O que a loja vende?</label><input id="apl-segmento" name="segmento" placeholder="Ex.: moda feminina, suplementos, móveis" required><span class="apl-msg">Me conta em poucas palavras.</span></div>'+
-      '<div class="apl-campo" data-radio="equipe"><span class="apl-perg">Quantas pessoas cuidam do marketing da loja?</span>'+opcoes('equipe',['Só eu','2 a 5','6 a 15','Time + agência'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
+      '<h3>Agora, <span class="dim">a sua empresa.</span></h3>'+
+      '<p class="apl-sub">Assim a gente chega na conversa já sabendo onde a empresa está.</p>'+
+      '<div class="apl-campo"><label for="apl-empresa">Nome da empresa</label><input id="apl-empresa" name="empresa" required><span class="apl-msg">Qual é o nome da empresa?</span></div>'+
+      '<div class="apl-campo"><label for="apl-link">Site ou Instagram</label><input id="apl-link" name="link" placeholder="suaempresa.com.br"></div>'+
+      '<div class="apl-campo"><label for="apl-segmento">O que a empresa faz?</label><input id="apl-segmento" name="segmento" placeholder="Ex.: clínica, escola, restaurante, moda" required><span class="apl-msg">Me conta em poucas palavras.</span></div>'+
+      '<div class="apl-campo" data-radio="equipe"><span class="apl-perg">Quantas pessoas trabalham na empresa?</span>'+opcoes('equipe',['Só eu','2 a 5','6 a 15','Mais de 15'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
       
      '</section>'+
 
      '<section class="apl-etapa" data-etapa="3">'+
       '<h3>E o momento <span class="dim">de agora.</span></h3>'+
       '<p class="apl-sub">É aqui que a gente entende qual problema a marca precisa resolver.</p>'+
-      '<div class="apl-campo" data-radio="servico"><span class="apl-perg">Qual serviço você procura?</span>'+opcoes('servico',["Diagnóstico de Marca da Loja", "Sistema de Marca para E-commerce", "Direção de Marca Mensal", "Ainda não sei, quero ajuda para escolher"])+'<span class="apl-msg">Escolhe um serviço, ou a última opção se ainda não sabe.</span></div>'+
-      '<div class="apl-campo"><label for="apl-trava">O que mais está travando a loja hoje?</label><textarea id="apl-trava" name="desafio" required></textarea><span class="apl-msg">Escreve com as suas palavras, do jeito que vier.</span></div>'+
-      '<div class="apl-campo" data-radio="investimento"><span class="apl-perg">O valor do projeto é apresentado na conversa, depois que a gente entender o escopo. A loja tem verba separada para marca neste&nbsp;momento?</span>'+opcoes('investimento',['Tem verba','Quero entender melhor','Ainda não é o momento'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
+      '<div class="apl-campo" data-radio="servico"><span class="apl-perg">Qual serviço você procura?</span>'+opcoes('servico',["Diagnóstico de Percepção", "Projeto de Percepção", "Direção de Marca Mensal", "Ainda não sei, quero ajuda para escolher"])+'<span class="apl-msg">Escolhe um serviço, ou a última opção se ainda não sabe.</span></div>'+
+      '<div class="apl-campo"><label for="apl-trava">O que você mais ouve de quem não fecha?</label><textarea id="apl-trava" name="desafio" required></textarea><span class="apl-msg">Escreve com as suas palavras, do jeito que vier.</span></div>'+
+      '<div class="apl-campo" data-radio="investimento"><span class="apl-perg">O valor do projeto é apresentado na conversa, depois que a gente entender o escopo. A empresa tem verba separada para marca neste&nbsp;momento?</span>'+opcoes('investimento',['Tem verba','Quero entender melhor','Ainda não é o momento'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
       '<div class="apl-campo" data-radio="quando"><span class="apl-perg">Quando você quer começar?</span>'+opcoes('quando',['Agora','Nos próximos 3 meses','Ainda estou pesquisando'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
-      '<div class="apl-campo apl-aceite"><label class="apl-check"><input type="checkbox" name="consentimento" value="Sim" required><span>Concordo que o Attom use estes dados para responder à minha aplicação. Posso pedir para apagar a qualquer&nbsp;momento.</span></label><span class="apl-msg">Preciso do seu ok para usar os dados.</span></div>'+
+      '<div class="apl-campo apl-aceite"><label class="apl-check"><input type="checkbox" name="consentimento" value="Sim" required><span>Concordo que a Attom use estes dados para responder à minha aplicação. Posso pedir para apagar a qualquer&nbsp;momento.</span></label><span class="apl-msg">Preciso do seu ok para usar os dados.</span></div>'+
      '</section>'+
 
      '<section class="apl-etapa apl-fim" data-etapa="4">'+

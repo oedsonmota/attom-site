@@ -1407,3 +1407,6 @@ body{font-feature-settings:normal}
 .pil--azul .pil-btn{background:#fff;color:var(--azul)}
 .pil--preto .pil-btn{background:var(--azul);color:#fff}
 .pil-pe{gap:12px}
+
+/* serviço com dois tamanhos no mesmo cartão */
+.pil-rot--2{margin-top:22px}

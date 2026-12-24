@@ -69,7 +69,7 @@
   addEventListener('scroll', f, { passive: true }); f();
 })();
 
-/* ===== seção e-commerce: pontos de contato + painel ===== */
+/* ===== momentos da venda: pontos de contato + painel ===== */
 (function(){
   var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var toque = matchMedia('(hover: none)').matches;
@@ -84,10 +84,10 @@
     else if (!es[0].isIntersecting) { clearInterval(ciclo); ciclo = null; }
   }).observe(lista);
 
-  /* painel: tendência só mídia x marca + mídia (sem números absolutos) */
+  /* painel: percepção antes x depois (sem números absolutos) */
   var dados = {
-    midia: { roas: ['caindo', 30], rec: ['baixa', 18], tic: ['parado', 40], cup: ['alto', 72], serie: [60, 58, 63, 55, 57, 52, 54, 49, 51, 47, 48, 45] },
-    marca: { roas: ['↑ subindo', 78], rec: ['↑ crescendo', 66], tic: ['↑ maior', 74], cup: ['↓ menor', 22], serie: [60, 57, 55, 50, 46, 41, 37, 33, 29, 24, 20, 15] }
+    midia: { roas: ['baixo', 30], rec: ['baixa', 18], tic: ['pouca', 40], cup: ['alta', 72], serie: [60, 58, 63, 55, 57, 52, 54, 49, 51, 47, 48, 45] },
+    marca: { roas: ['↑ maior', 78], rec: ['↑ maior', 66], tic: ['↑ maior', 74], cup: ['↓ menor', 22], serie: [60, 57, 55, 50, 46, 41, 37, 33, 29, 24, 20, 15] }
   };
   function caminho(sr){ return 'M' + sr.map(function(v, i){ return (i * (400 / (sr.length - 1))).toFixed(1) + ' ' + (v * 1.6 - 10).toFixed(1); }).join(' L'); }
   function aplica(modo){
