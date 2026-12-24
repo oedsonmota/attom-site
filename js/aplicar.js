@@ -40,7 +40,7 @@
      '<section class="apl-etapa" data-etapa="3">'+
       '<h3>E o momento <span class="dim">de agora.</span></h3>'+
       '<p class="apl-sub">É aqui que a gente entende qual problema a marca precisa resolver.</p>'+
-      '<div class="apl-campo" data-radio="servico"><span class="apl-perg">Qual serviço você procura?</span>'+opcoes('servico',["Diagnóstico de Percepção", "Projeto de Percepção", "Direção de Marca Mensal", "Ainda não sei, quero ajuda para escolher"])+'<span class="apl-msg">Escolhe um serviço, ou a última opção se ainda não sabe.</span></div>'+
+      '<div class="apl-campo" data-radio="servico"><span class="apl-perg">Qual serviço você procura?</span>'+opcoes('servico',["Diagnóstico de Percepção", "Programa Valor Percebido", "Ainda não sei, quero ajuda para escolher"])+'<span class="apl-msg">Escolhe um serviço, ou a última opção se ainda não sabe.</span></div>'+
       '<div class="apl-campo"><label for="apl-trava">O que você mais ouve de quem não fecha?</label><textarea id="apl-trava" name="desafio" required></textarea><span class="apl-msg">Escreve com as suas palavras, do jeito que vier.</span></div>'+
       '<div class="apl-campo" data-radio="investimento"><span class="apl-perg">O valor do projeto é apresentado na conversa, depois que a gente entender o escopo. Você tem verba separada para marca neste&nbsp;momento?</span>'+opcoes('investimento',['Tenho verba','Quero entender melhor','Ainda não é o momento'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
       '<div class="apl-campo" data-radio="quando"><span class="apl-perg">Quando você quer começar?</span>'+opcoes('quando',['Agora','Nos próximos 3 meses','Ainda estou pesquisando'])+'<span class="apl-msg">Escolhe uma opção.</span></div>'+
