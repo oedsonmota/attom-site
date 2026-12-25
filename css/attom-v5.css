@@ -42,7 +42,7 @@
 .v5-t:nth-child(3) h3,.v5-t:nth-child(7) h3{margin:0;font-weight:500;font-size:clamp(28px,3.2vw,48px);letter-spacing:-.045em;line-height:1}
 .v5-t:nth-child(3) p,.v5-t:nth-child(7) p{font-size:clamp(17px,1.4vw,21px)}
 
-.v5-pils{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)!important}
+.v5-pils{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)!important}
 .v5-pils .pil{padding:clamp(26px,2.6vw,38px)}
 .v5-pils .pil-g{max-width:300px;width:100%}
 .v5-pils .pil-pe{margin-top:auto;padding-top:24px}
