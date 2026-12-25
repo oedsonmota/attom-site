@@ -183,7 +183,7 @@
       var g = q('[data-c-galeria]'); g.innerHTML = '';
       gal.slice(1).forEach(function(m, j){ g.appendChild(midia(m, p.nome, j + 1, false)); });
       if (ioG) [].slice.call(g.children).forEach(function(el){ el.classList.add('fora'); ioG.observe(el); });
-      q('[data-c-cred]').textContent = p.cred.replace('Attom Studio', 'Attom® studio');
+      q('[data-c-cred]').textContent = p.cred.replace('Attom Studio', 'Attom');
       q('[data-c-seguinte-nome]').textContent = P[(p.i + 1) % P.length].nome;
       caso.scrollTop = 0;
     };
